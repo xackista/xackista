@@ -1,12 +1,12 @@
 # Zaki Zahid — AI Aspirant | Infrastructure & Systems Engineering
 
-**AI Aspirant | Machine Learning Foundations | MLOps & AI Infrastructure | Linux | Automation | Cloud-Native Platforms**
+**AI Aspirant | Machine Learning | Generative AI | MLOps & AI Infrastructure | Linux | Automation**
 
-I’m an infrastructure and systems engineer with 10+ years of experience across enterprise Linux, virtualization, security, automation and production operations. I’m now building on that foundation to deepen my capabilities in **Artificial Intelligence, Machine Learning and MLOps**.
+I’m an infrastructure and systems engineer with 10+ years of experience across enterprise Linux, virtualization, security, automation and production operations. I’m building on that foundation to deepen my capabilities in **Artificial Intelligence, Machine Learning and MLOps** through practical experiments and engineering labs.
 
-My goal is to understand AI beyond using tools: learn the underlying concepts, build practical projects, experiment with models and data, and develop the engineering skills required to deploy, operate, secure and monitor AI systems reliably.
+My focus is to understand AI beyond using tools: work with data, train and evaluate models, explore retrieval-augmented generation, and learn how to deploy, secure, monitor and operate AI systems reliably.
 
-I bring a systems-engineering perspective to this journey: dependable infrastructure, automation, security, observability and disciplined troubleshooting are essential parts of turning AI experiments into useful real-world systems.
+I bring a systems-engineering perspective to this work. Dependable infrastructure, automation, security, observability and disciplined troubleshooting are essential to turning AI experiments into useful real-world systems.
 
 ---
 
@@ -18,13 +18,13 @@ I bring a systems-engineering perspective to this journey: dependable infrastruc
 | **Deep Learning** | Neural-network fundamentals and experimentation |
 | **Generative AI** | LLM concepts, prompting, RAG and AI-assisted workflows |
 | **MLOps** | Reproducible experiments, model lifecycle, deployment and monitoring |
-| **AI Infrastructure** | Linux, containers, GPU-aware environments and reliable platforms |
+| **AI Infrastructure** | Linux, containers, resource planning and reliable platforms |
 | **AI Security** | Secure deployments, access control and data protection |
 | **Python & Automation** | Python development, scripting and repeatable workflows |
 
 ---
 
-## 🧭 My Engineering Foundation
+## 🧭 Engineering Foundation
 
 My professional background gives me practical experience in the systems that support modern software and AI platforms:
 
@@ -37,7 +37,7 @@ My professional background gives me practical experience in the systems that sup
 - **Observability:** Prometheus, Grafana, Zabbix, monitoring and operational runbooks
 - **High Availability:** Pacemaker/Corosync, HAProxy, Keepalived and recovery workflows
 
-I see these skills as a strong foundation for learning and engineering production-ready AI systems—not as a substitute for AI/ML knowledge, which I am actively developing.
+These skills provide a foundation for AI engineering; they complement rather than replace the AI/ML knowledge I am actively developing.
 
 ---
 
@@ -45,45 +45,51 @@ I see these skills as a strong foundation for learning and engineering productio
 
 **MS Computer Engineering** — National University of Sciences and Technology (NUST)
 
-My graduate work included machine-learning and pattern-recognition research, including a project involving multimodal emotion recognition.
+Graduate work included machine-learning and pattern-recognition research, including a project involving multimodal emotion recognition.
 
 **BS Computer Engineering** — University of Engineering and Technology (UET), Taxila
 
 ---
 
-## 🚀 AI & MLOps Project Portfolio
+## 🚀 AI & MLOps Lab Portfolio
 
-These are project blueprints and learning initiatives. Implementation, results and validation evidence will be added as each project is completed.
+A hands-on portfolio of learning projects, implementation work and infrastructure experiments. Each project page documents its objective, technical approach and areas being explored. Results and performance claims will be added as they are validated.
 
-### 1. [End-to-End Machine Learning: Customer Churn Prediction](projects/ai-ml-foundations/)
+### <a href="projects/ai-ml-foundations/">1. End-to-End Machine Learning: Customer Churn Prediction</a>
 
-Build a complete ML workflow using a public dataset: exploratory data analysis, preprocessing, feature engineering, model training, evaluation and error analysis.
+<sub>**Status: In Progress**</sub>
 
-**Planned tools:** Python, pandas, NumPy, scikit-learn and Jupyter.
+Develop an end-to-end supervised learning workflow using a public dataset, covering data exploration, preprocessing, feature engineering, model training, evaluation and error analysis.
 
-### 2. [Retrieval-Augmented Generation (RAG) Knowledge Assistant](projects/rag-knowledge-assistant/)
+**Focus:** Python, pandas, NumPy, scikit-learn and Jupyter.
 
-Develop a document-based question-answering assistant that retrieves relevant technical content, generates context-grounded answers and provides source references.
+### <a href="projects/rag-knowledge-assistant/">2. Retrieval-Augmented Generation (RAG) Knowledge Assistant</a>
 
-**Planned tools:** Python, embeddings, FAISS or Chroma, and an LLM interface.
+<sub>**Status: In Progress**</sub>
 
-### 3. [MLOps: Model Packaging, API Serving & Monitoring](projects/mlops-model-serving/)
+Explore a document-grounded question-answering workflow: ingest technical documents, create embeddings, retrieve relevant passages and generate answers with source references.
 
-Package a trained model behind a REST API, containerize it, add automated tests and explore model versioning, health checks, logging and inference monitoring.
+**Focus:** Python, embeddings, vector search, retrieval evaluation and LLM integration.
 
-**Planned tools:** Python, scikit-learn, FastAPI, Docker/Podman, pytest and GitHub Actions.
+### <a href="projects/mlops-model-serving/">3. MLOps: Model Packaging, API Serving & Monitoring</a>
 
-### 4. [AI Infrastructure Lab: Self-Hosted Model Serving](projects/ai-infrastructure-lab/)
+<sub>**Status: Lab Project**</sub>
 
-Explore deployment of an open-source model on Linux, including container-based serving, resource requirements, API security, observability and operational troubleshooting.
+A practical engineering lab around packaging a model as an API service, containerization, automated testing, model versioning and operational monitoring.
 
-**Planned tools:** Linux, Python, Docker/Podman, an open-source model-serving runtime and Prometheus/Grafana.
+**Focus:** Python, scikit-learn, FastAPI, Docker/Podman, pytest and CI.
+
+### <a href="projects/ai-infrastructure-lab/">4. AI Infrastructure Lab: Self-Hosted Model Serving</a>
+
+<sub>**Status: Lab Project**</sub>
+
+Explore the infrastructure side of model hosting on Linux, including container-based serving, resource requirements, access control, observability and troubleshooting.
+
+**Focus:** Linux, containers, model-serving runtimes, API security and Prometheus/Grafana.
 
 ---
 
 ## 🔐 Engineering Principles
-
-Whether working with infrastructure or AI systems, I value:
 
 - Evidence-based problem solving
 - Reproducible experiments and documented workflows
@@ -103,6 +109,4 @@ I’m interested in connecting with people working in **AI, machine learning, ML
 
 ---
 
-## 📌 A Note on This Profile
-
-I’m an **AI aspirant and active learner**, building on an established career in infrastructure and systems engineering. This profile will evolve as I complete and publish more AI/ML projects. I distinguish between professional experience, academic work, project blueprints, learning exercises and independently developed implementations.
+I’m an **AI aspirant and active learner**, building on an established career in infrastructure and systems engineering. This portfolio is a working record of practical development: project status reflects the current stage, while results and implementation details are documented as they are verified.
