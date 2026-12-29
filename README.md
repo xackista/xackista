@@ -1,102 +1,98 @@
-# Zaki Zahid — Linux Infrastructure & DevOps Engineering Portfolio
+# Zaki Zahid — AI Aspirant | Infrastructure & Systems Engineering
 
-**Senior Linux & Infrastructure Engineer | RHEL | VMware | Kubernetes/OpenShift | Security | Automation**
+**AI Aspirant | Machine Learning Foundations | MLOps & AI Infrastructure | Linux | Automation | Cloud-Native Platforms**
 
-10+ years working with enterprise infrastructure, Linux administration, virtualization, container platforms, storage, automation, monitoring and production troubleshooting.
+I’m an infrastructure and systems engineer with 10+ years of experience across enterprise Linux, virtualization, security, automation and production operations. I’m now building on that foundation to deepen my capabilities in **Artificial Intelligence, Machine Learning and MLOps**.
 
-This repository is my **technical evidence layer** for freelance infrastructure work. It is organized around real client problems: diagnose the failure, identify root cause, implement the safest practical remediation, validate the result and document how to prevent recurrence.
+My goal is to understand AI beyond using tools: learn the underlying concepts, build practical projects, experiment with models and data, and develop the engineering skills required to deploy, operate, secure and monitor AI systems reliably.
 
-> **Portfolio policy:** Public lab/reference material only. No employer credentials, customer data, private IPs, proprietary configurations or confidential information are included. Production experience is described separately from public lab evidence.
+I bring a systems-engineering perspective to this journey: dependable infrastructure, automation, security, observability and disciplined troubleshooting are essential parts of turning AI experiments into useful real-world systems.
 
 ---
 
-## 🎯 What I Help Clients Solve
+## 🎯 Current Direction
 
-| Client need | Relevant evidence |
+My learning and project interests include:
+
+| Area | Focus |
 |---|---|
-| **Linux / RHEL administration** | Production troubleshooting, systemd, LVM, filesystems, networking, DNS, repositories, performance |
-| **Linux security hardening** | SELinux, auditd, AIDE, firewalld, SSH hardening, TLS, security baselines |
-| **VMware infrastructure** | ESXi, vCenter, HA, DRS, VMkernel networking, SAN, datastores, multipathing |
-| **Kubernetes administration** | HA control plane, workloads, RBAC, networking, storage, node/pod troubleshooting |
-| **OpenShift** | UPI, RHCOS, Ignition, DNS, HAProxy/Keepalived, certificates, VMware deployments |
-| **Infrastructure automation** | Ansible, Terraform, Bash, Python, repeatable configuration and provisioning |
-| **Storage** | SAN/LUNs, multipathing, LVM, Ceph, Kubernetes CSI and storage troubleshooting |
-| **Monitoring / observability** | Prometheus, Grafana, Zabbix, alerting, dashboards and operational runbooks |
-| **High availability** | Pacemaker/Corosync, HAProxy, Keepalived, failover and recovery workflows |
-| **Containers / CI/CD** | Docker, Podman, Jenkins, GitLab CI/CD, build/deploy automation |
+| **AI & Machine Learning** | Core concepts, model training and evaluation, practical ML workflows |
+| **Deep Learning** | Neural-network fundamentals and experimentation |
+| **Generative AI** | LLM concepts, prompting, retrieval-augmented generation (RAG) and AI-assisted workflows |
+| **MLOps** | Reproducible experiments, model lifecycle, deployment, monitoring and automation |
+| **AI Infrastructure** | Linux, containers, GPU-aware environments, scalable and reliable platforms |
+| **AI Security** | Secure deployments, access control, data protection and operational risk |
+| **Python & Automation** | Python development, scripting and repeatable workflows |
+
+I’m approaching these areas through structured learning and hands-on practice. I aim to publish projects with clear explanations, reproducible steps and honest descriptions of what I have built and learned.
 
 ---
 
-## ⭐ Start Here — Client Evidence
+## 🧭 My Engineering Foundation
 
-**[→ Client Quick Start](CLIENT-QUICKSTART.md)** — choose the evidence most relevant to your infrastructure problem.
+My professional background gives me practical experience in the systems that support modern software and AI platforms:
 
-**[→ Complete Project Index](PROJECTS.md)** — all case studies, architecture documents and troubleshooting evidence.
+- **Linux:** RHEL, Ubuntu, enterprise administration, troubleshooting and performance
+- **Virtualization:** VMware vSphere, ESXi, vCenter, HA and DRS
+- **Containers & Platforms:** Docker, Podman, Kubernetes and OpenShift
+- **Automation:** Ansible, Terraform, Bash and Python scripting
+- **Security:** Linux hardening, SELinux, auditd, vulnerability remediation, endpoint and infrastructure security
+- **Storage:** SAN, multipathing, LVM, Ceph and Kubernetes CSI
+- **Observability:** Prometheus, Grafana, Zabbix, monitoring and operational runbooks
+- **High Availability:** Pacemaker/Corosync, HAProxy, Keepalived and recovery workflows
 
-### Core portfolio projects
-
-1. **[🐧 Enterprise Linux Administration](projects/linux-administration)** — production troubleshooting, performance, LVM, networking and systemd
-2. **[🛡️ RHEL Security Hardening](projects/rhel-security-hardening)** — SELinux, auditd, AIDE, firewalld, SSH and Ansible
-3. **[☸️ Kubernetes HA Platform](projects/kubernetes-ha-lab)** — HA control plane, API VIP, RBAC, workloads, storage and troubleshooting
-4. **[🔴 OpenShift UPI on VMware](projects/openshift-vmware)** — RHCOS, Ignition, DNS, HAProxy, certificates and cluster validation
-5. **[🖥️ VMware HA/DRS + SAN](projects/vmware-ha-drs-san)** — vSphere, HA, DRS, VMkernel, SAN and multipathing
-6. **[⚙️ Infrastructure Automation](projects/infrastructure-automation)** — Ansible, Terraform, Linux baselines and repeatable configuration
-7. **[💾 Ceph + Kubernetes CSI](projects/ceph-kubernetes-csi)** — RBD, CSI, CephX and storage troubleshooting
-8. **[📊 Monitoring & Observability](projects/monitoring-stack)** — Prometheus, Grafana, alerting and operational runbooks
+I see these skills as a strong foundation for learning and engineering production-ready AI systems—not as a substitute for AI/ML knowledge, which I am actively developing.
 
 ---
 
-## 🧭 How I Approach Infrastructure Work
+## 🎓 Academic Background
 
-```text
-Understand → Assess → Collect Evidence → Isolate Root Cause
-          → Design Lowest-Risk Fix → Implement → Validate
-          → Monitor → Document → Prevent Recurrence
-```
+**MS Computer Engineering** — National University of Sciences and Technology (NUST)
 
-For production incidents, I prioritize evidence preservation, controlled changes, rollback awareness and post-change validation instead of repeated trial-and-error restarts.
+My graduate work included machine-learning and pattern-recognition research, including a project involving multimodal emotion recognition.
+
+**BS Computer Engineering** — University of Engineering and Technology (UET), Taxila
 
 ---
 
-## 🔐 Security Is Built Into the Administration Workflow
+## 🚀 What I’m Building
 
-Linux administration and security are treated together where appropriate:
+I’m using GitHub to document my progress from AI fundamentals toward practical AI engineering.
 
-**SELinux · auditd · AIDE · firewalld · SSH hardening · least privilege · TLS/certificates · logging · security baselines · CIS-oriented controls**
+Planned and evolving areas of work include:
 
-The repository demonstrates practical configuration and troubleshooting concepts without exposing sensitive production information.
+1. **Machine Learning Foundations** — small, well-documented experiments covering data preparation, training, evaluation and model behaviour.
+2. **Deep Learning Experiments** — practical exploration of neural-network concepts and model architectures.
+3. **Generative AI Applications** — experiments with LLM-based applications, prompting and retrieval-augmented generation.
+4. **MLOps & Deployment** — exploring how models can be packaged, deployed, monitored and maintained.
+5. **AI Infrastructure** — applying Linux, containers, automation, security and observability to AI workloads.
 
----
-
-## 📚 Evidence Structure
-
-Each major project is designed to answer the questions a client or technical reviewer actually cares about:
-
-- **What problem does this solve?**
-- **What environment/components are involved?**
-- **How is the problem diagnosed?**
-- **What commands/configuration demonstrate the work?**
-- **What is the root cause?**
-- **What is the remediation and why is it safe?**
-- **How is success validated?**
-- **What operational/security considerations remain?**
-
-Where applicable, projects also include architecture diagrams, troubleshooting flows, automation examples, validation steps and runbook-style documentation.
+As projects mature, I’ll add implementation details, source code, architecture diagrams, validation results and lessons learned.
 
 ---
 
-## 💼 Freelance Focus
+## 🔐 Engineering Principles
 
-Available for remote projects involving:
+Whether working with infrastructure or AI systems, I value:
 
-**Linux/RHEL administration · production troubleshooting · Linux security hardening · VMware · Kubernetes · OpenShift · Ceph/storage · Ansible · Terraform · infrastructure automation · monitoring · HA · containers · CI/CD**
-
-**Upwork:** https://www.upwork.com/freelancers/zzsheikh
-
-**GitHub:** https://github.com/xackista
+- Evidence-based problem solving
+- Reproducible experiments and documented workflows
+- Security and privacy by design
+- Automation over repetitive manual work
+- Clear validation and measurable outcomes
+- Honest communication about limitations and results
 
 ---
 
-## ⚠️ Evidence & Experience Disclaimer
+## 🤝 Connect
 
-This portfolio intentionally distinguishes **public lab/reference evidence** from **professional production experience**. Project documentation demonstrates technical approach and capability; it does not claim that every screenshot, configuration or lab topology represents a specific employer environment.
+I’m interested in connecting with people working in **AI, machine learning, MLOps and AI infrastructure**, and learning through collaboration and practical projects.
+
+- **GitHub:** https://github.com/xackista
+- **Upwork:** https://www.upwork.com/freelancers/zzsheikh
+
+---
+
+## 📌 A Note on This Profile
+
+I’m an **AI aspirant and active learner**, building on an established career in infrastructure and systems engineering. This profile will evolve as I complete and publish more AI/ML projects. I aim to distinguish clearly between professional experience, academic work, learning exercises and independently developed projects.
