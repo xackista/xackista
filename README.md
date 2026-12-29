@@ -12,19 +12,15 @@ I bring a systems-engineering perspective to this journey: dependable infrastruc
 
 ## 🎯 Current Direction
 
-My learning and project interests include:
-
 | Area | Focus |
 |---|---|
 | **AI & Machine Learning** | Core concepts, model training and evaluation, practical ML workflows |
 | **Deep Learning** | Neural-network fundamentals and experimentation |
-| **Generative AI** | LLM concepts, prompting, retrieval-augmented generation (RAG) and AI-assisted workflows |
-| **MLOps** | Reproducible experiments, model lifecycle, deployment, monitoring and automation |
-| **AI Infrastructure** | Linux, containers, GPU-aware environments, scalable and reliable platforms |
-| **AI Security** | Secure deployments, access control, data protection and operational risk |
+| **Generative AI** | LLM concepts, prompting, RAG and AI-assisted workflows |
+| **MLOps** | Reproducible experiments, model lifecycle, deployment and monitoring |
+| **AI Infrastructure** | Linux, containers, GPU-aware environments and reliable platforms |
+| **AI Security** | Secure deployments, access control and data protection |
 | **Python & Automation** | Python development, scripting and repeatable workflows |
-
-I’m approaching these areas through structured learning and hands-on practice. I aim to publish projects with clear explanations, reproducible steps and honest descriptions of what I have built and learned.
 
 ---
 
@@ -55,19 +51,33 @@ My graduate work included machine-learning and pattern-recognition research, inc
 
 ---
 
-## 🚀 What I’m Building
+## 🚀 AI & MLOps Project Portfolio
 
-I’m using GitHub to document my progress from AI fundamentals toward practical AI engineering.
+These are project blueprints and learning initiatives. Implementation, results and validation evidence will be added as each project is completed.
 
-Planned and evolving areas of work include:
+### 1. [End-to-End Machine Learning: Customer Churn Prediction](projects/ai-ml-foundations/)
 
-1. **Machine Learning Foundations** — small, well-documented experiments covering data preparation, training, evaluation and model behaviour.
-2. **Deep Learning Experiments** — practical exploration of neural-network concepts and model architectures.
-3. **Generative AI Applications** — experiments with LLM-based applications, prompting and retrieval-augmented generation.
-4. **MLOps & Deployment** — exploring how models can be packaged, deployed, monitored and maintained.
-5. **AI Infrastructure** — applying Linux, containers, automation, security and observability to AI workloads.
+Build a complete ML workflow using a public dataset: exploratory data analysis, preprocessing, feature engineering, model training, evaluation and error analysis.
 
-As projects mature, I’ll add implementation details, source code, architecture diagrams, validation results and lessons learned.
+**Planned tools:** Python, pandas, NumPy, scikit-learn and Jupyter.
+
+### 2. [Retrieval-Augmented Generation (RAG) Knowledge Assistant](projects/rag-knowledge-assistant/)
+
+Develop a document-based question-answering assistant that retrieves relevant technical content, generates context-grounded answers and provides source references.
+
+**Planned tools:** Python, embeddings, FAISS or Chroma, and an LLM interface.
+
+### 3. [MLOps: Model Packaging, API Serving & Monitoring](projects/mlops-model-serving/)
+
+Package a trained model behind a REST API, containerize it, add automated tests and explore model versioning, health checks, logging and inference monitoring.
+
+**Planned tools:** Python, scikit-learn, FastAPI, Docker/Podman, pytest and GitHub Actions.
+
+### 4. [AI Infrastructure Lab: Self-Hosted Model Serving](projects/ai-infrastructure-lab/)
+
+Explore deployment of an open-source model on Linux, including container-based serving, resource requirements, API security, observability and operational troubleshooting.
+
+**Planned tools:** Linux, Python, Docker/Podman, an open-source model-serving runtime and Prometheus/Grafana.
 
 ---
 
@@ -95,4 +105,4 @@ I’m interested in connecting with people working in **AI, machine learning, ML
 
 ## 📌 A Note on This Profile
 
-I’m an **AI aspirant and active learner**, building on an established career in infrastructure and systems engineering. This profile will evolve as I complete and publish more AI/ML projects. I aim to distinguish clearly between professional experience, academic work, learning exercises and independently developed projects.
+I’m an **AI aspirant and active learner**, building on an established career in infrastructure and systems engineering. This profile will evolve as I complete and publish more AI/ML projects. I distinguish between professional experience, academic work, project blueprints, learning exercises and independently developed implementations.
