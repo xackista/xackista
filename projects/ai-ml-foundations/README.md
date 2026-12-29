@@ -1,22 +1,26 @@
 # End-to-End Machine Learning: Customer Churn Prediction
 
-**Status:** Planned learning project
+**Status: In Progress**
 
-## Objective
-Build a reproducible machine-learning workflow that predicts customer churn from a public, non-sensitive dataset.
+## Overview
 
-## What this project will demonstrate
-- Exploratory data analysis and data-quality checks
-- Feature preprocessing and train/validation/test splits
-- Baseline model comparison (for example, logistic regression and random forest)
-- Evaluation using precision, recall, F1-score, ROC-AUC and a confusion matrix
-- Model error analysis and explainability
-- Reproducible training and inference
+This project is an applied machine-learning exercise focused on predicting customer churn from a public dataset. The aim is to build a clear, reproducible workflow and understand the decisions involved at each stage—not just produce a model score.
 
-## Proposed stack
+## Work areas
+
+- Inspect the dataset, identify data-quality issues and explore feature distributions.
+- Prepare features and define leakage-safe training and evaluation splits.
+- Establish a simple baseline before comparing candidate models.
+- Evaluate precision, recall, F1-score, ROC-AUC and the confusion matrix.
+- Review false positives and false negatives, and document model limitations.
+- Keep preprocessing and inference steps reproducible.
+
+## Technical stack
+
 Python, pandas, NumPy, scikit-learn, Matplotlib and Jupyter.
 
-## Suggested structure
+## Working structure
+
 ```text
 ai-ml-foundations/
 ├── data/                 # Dataset instructions; do not commit private data
@@ -30,7 +34,15 @@ ai-ml-foundations/
 └── README.md
 ```
 
-## Completion criteria
-Document the dataset source, baseline, selected model, evaluation results, limitations and instructions to reproduce the experiment.
+## Validation checklist
 
-**Note:** This is a project blueprint. Results and implementation will be added after the work is completed.
+- [ ] Record the public dataset source and target definition.
+- [ ] Complete exploratory analysis and data-quality checks.
+- [ ] Build and document a baseline model.
+- [ ] Compare models using appropriate metrics.
+- [ ] Review errors and potential data leakage.
+- [ ] Add reproducible setup and execution instructions.
+
+## Notes
+
+This is an active learning project. Dataset-specific findings, model metrics and conclusions will be recorded here after they have been generated and checked. No performance results are claimed in advance.
